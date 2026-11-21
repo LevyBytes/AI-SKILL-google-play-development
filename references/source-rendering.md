@@ -1,5 +1,7 @@
 # Source rendering and capture
 
+Before generating any screenshot, satisfy the [owner approval gate for all visible example data](localized-content.md#owner-approval-required-before-screenshot-generation). This applies to previews and mockups as well as final captures.
+
 Choose a capture method that truthfully represents the app. A browser rendering of the app UI can support a marketing composition; it does not establish APK, physical-device or XR compatibility. Native permission, credential and biometric prompts require authentic system captures when represented as actual system UI.
 
 ## Render at the final pixel size

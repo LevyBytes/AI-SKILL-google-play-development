@@ -19,7 +19,7 @@ metadata:
 - Open when selecting publishing, monetization, reporting, review-reply, permissions or voided-purchase automation APIs. [Developer API selection](references/automation/index.md).
 - Open when choosing screenshot categories, dimensions, byte limits or the authority of the saved Console preset. [Screenshot requirements](references/screenshot-requirements.md).
 - Open when capturing responsive UI at final resolution, selecting a viewport or preserving native system controls. [Source rendering and capture](references/source-rendering.md).
-- Open when preparing approved copy, translated UI, localized filenames or matching examples across languages. [Localized content](references/localized-content.md).
+- Before generating any screenshot, open the [owner approval gate for visible example data](references/localized-content.md#owner-approval-required-before-screenshot-generation); also use this reference for approved copy, translated UI, localized filenames and examples across languages.
 - Open when building the view, language and category matrix or recording approvals, hashes and rendering evidence. [Manifest contract](references/manifest-contract.md).
 - Open when running the portable tools, interpreting exit codes or distinguishing a batch pass from complete-set counts. [Validation commands](references/validation-commands.md).
 - Open when reviewing captured pixels, native authentication or XR evidence and deciding what a delivery actually proves. [Review and delivery](references/review-and-delivery.md).
