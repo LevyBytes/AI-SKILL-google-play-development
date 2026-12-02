@@ -25,10 +25,6 @@ metadata:
 - Open when reviewing captured pixels, native authentication or XR evidence and deciding what a delivery actually proves. [Review and delivery](references/review-and-delivery.md).
 - Open when a screenshot fails decoding, dimensions, naming, hashes, matrix coverage or count checks. [Validation failures](references/validation-failures.md).
 
-# Language Translations
-
-[Reference Language Selection](references/languages.md)
-
 # Context For Open Source
 
 Skill reference documentation is interpreted content for use in open source projects. Check against [official documentation sources](https://developer.android.com/google/play) when dealing with defects or issues that may come up from interpreting this skill's references.
